@@ -1,4 +1,4 @@
-# Masjid Al-Ishlah Sidowungu
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-banner-dark.svg"><img src="docs/readme-banner-light.svg" width="100%" alt="masjid-alishlah-sidowungu: website for a local mosque"></picture></p>
 
 Website profil dan informasi untuk masjid lingkungan: jadwal sholat yang diperbarui otomatis, agenda kajian, fasilitas, transparansi kas, dan alur donasi ZISWAF (zakat, infaq, sedekah, wakaf).
 
